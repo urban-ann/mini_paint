@@ -1,3 +1,0 @@
-C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\mini_paint.dir/objects.a
-C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\mini_paint.dir/objects.a @CMakeFiles\mini_paint.dir\objects1.rsp
-C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\mini_paint.dir/objects.a -Wl,--no-whole-archive -o mini_paint.exe -Wl,--out-implib,libmini_paint.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\mini_paint.dir\linkLibs.rsp
