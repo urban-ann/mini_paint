@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+eee42cc81b6136849a73915673953f40 CMakeFiles/mini_paint_autogen
+3dc16fde78ed770b559fa19fa7c53262 mini_paint_autogen/timestamp

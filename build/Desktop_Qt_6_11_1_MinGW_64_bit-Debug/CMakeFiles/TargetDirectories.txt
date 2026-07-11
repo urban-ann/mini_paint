@@ -1,0 +1,9 @@
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/mini_paint.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/mini_paint_autogen_timestamp_deps.dir
+C:/qt_projects/mini_paint/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/mini_paint_autogen.dir
